@@ -37,7 +37,7 @@ This will Install  Wine, Mingw Cross Compiler and Libstdc++.
 * Navigate to Neutron Folder.
 * Run the Script
 
-**If you do not know how to Run a Python Script. Learn how! Just joking, here : **
+**If you do not know how to Run a Python Script. Learn how! Just joking, here :**
 
 * Open Terminal.
 * Navigate to Neutron Folder.
